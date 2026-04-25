@@ -1,16 +1,30 @@
 ## Hi there 👋
 
-<!--
-**amitcoder-dev/amitcoder-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋 I'm Amit Singh
 
-Here are some ideas to get you started:
+💻 B.Tech CSE Student | Aspiring Software Engineer  
+🌱 Currently learning C, C++, Java, Python and Data Structures  
+🚀 Exploring Open Source and GitHub Projects  
+🧠 Interested in AI, Problem Solving and Competitive Programming  
+📚 Preparing for Tech + Civil Services Journey  
+⚡ Building, Learning and Growing every day
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- C
+- C++
+- Java
+- Python
+- Git & GitHub
+- Linux
+
+## Current Focus
+- Data Structures and Algorithms
+- Java Development
+- Open Source Contributions
+- Python Projects
+- Software Development
+
+## Connect with Me
+📫 GitHub: github.com/amitcoder-dev
+
+> "Code. Learn. Build. Repeat."
